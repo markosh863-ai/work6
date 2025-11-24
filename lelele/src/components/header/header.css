@@ -1,0 +1,22 @@
+.header{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /*:  50px; */
+    box-shadow: 2px 3px 3px #291919;
+    font-weight: 900;
+    font-size: 20px;
+}
+.header .logo span{
+    color: blue;
+}
+.header div{
+    display: flex;
+    gap: 30px;
+}
+.header div a{
+    text-decoration: none;
+    color: black;
+}
